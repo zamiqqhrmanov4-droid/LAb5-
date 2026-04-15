@@ -1,0 +1,45 @@
+.card{
+    position: relative;
+    width: 600px;
+    height: 500px;
+}
+body{
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+.box{
+    position: absolute;
+    width: 200px;
+    height: 200px;
+}
+.g{
+    background-color: green;
+    top: 50px;
+    left: 50px;
+    z-index: 1;
+}
+.b{
+    background-color: rgb(3, 7, 243);
+    top: 50px;
+    left: 270px;
+    z-index: 1;
+}
+.y{
+    background-color: rgb(237, 241, 2);
+    top: 170px;
+    left: 140px;
+    z-index: 2;
+}
+.r{
+    background-color: rgb(238, 15, 15);
+    top: 170px;
+    left: 360px;
+    z-index: 3;
+}
+
+   
+
